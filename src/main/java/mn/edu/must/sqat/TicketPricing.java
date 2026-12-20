@@ -23,8 +23,8 @@ package mn.edu.must.sqat;
  *   <li>бүх тооцоо бүхэл тоогоор (int)</li>
  * </ul>
  *
- * <p>АНХААР: доорх хэрэгжүүлэлт спецификациас ХЭД ХЭДЭН газар зөрдөг.
- * Таны ажил — спецификациас тест бичиж зөрүүг илрүүлээд засах.</p>
+ * <p>Хэрэгжүүлэлтийг энэ спецификацитай тулгаж шалгасан:
+ * test-design.md, TicketPricingSpecTest, TicketPricingPropertyTest.</p>
  */
 public final class TicketPricing {
 
